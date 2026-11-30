@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Environment variables and passwords
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Generated temporary files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
